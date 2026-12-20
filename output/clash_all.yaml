@@ -5,15 +5,100 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: GB VMESS-07 | free-nodes - undefinedms
+  - name: GB VMESS-01 | free-nodes - undefinedms
     type: vmess
-    server: 178.93.212.159
+    server: 178.93.212.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: DE VMESS-02 | free-nodes - undefinedms
+    type: vmess
+    server: 82.153.62.187
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
+  - name: GB VMESS-03 | free-nodes - undefinedms
+    type: vmess
+    server: 151.247.78.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: DE VMESS-04 | free-nodes - undefinedms
+    type: vmess
+    server: 82.153.62.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: US VMESS-08 | free-nodes - undefinedms
+    type: vmess
+    server: 173.232.182.152
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: US VMESS-10 | free-nodes - undefinedms
+    type: vmess
+    server: 173.232.182.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: US VMESS-12 | free-nodes - undefinedms
+    type: vmess
+    server: 40.27.216.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: US VMESS-13 | free-nodes - undefinedms
+    type: vmess
+    server: 173.232.182.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: GB VMESS-14 | free-nodes - undefinedms
+    type: vmess
+    server: 178.93.212.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
+    type: vmess
+    server: 45.80.111.9
+    port: 2082
+    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: ip18.6929198.xyz
   - name: TG-@vvkj11 - undefinedms
     type: vmess
     server: 23.227.39.11
@@ -40,9 +125,18 @@ proxies:
       path: /HzuOihB6/
       headers:
         Host: 109.104.152.220
-  - name: 乌克兰 V2CROSS.COM - undefinedms
+  - name: 美国 加州 - undefinedms
     type: vmess
-    server: 178.93.212.143
+    server: 64.204.147.177
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 美国  - undefinedms
+    type: vmess
+    server: 40.27.216.26
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -58,25 +152,322 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
+  - name: 乌克兰 V2CROSS.COM - undefinedms
+    type: vmess
+    server: 178.93.212.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+  - name: 西班牙 V2CROSS.COM - undefinedms
+    type: vmess
+    server: 93.177.115.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 美国  - undefinedms
+    type: vmess
+    server: 40.27.216.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 乌克兰 V2CROSS.COM - undefinedms
+    type: vmess
+    server: 178.93.212.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
   - name: 美国 V2CROSS.COM - undefinedms
     type: vmess
-    server: 173.232.182.33
-    port: 11371
+    server: 173.232.182.62
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 乌克兰 V2CROSS.COM - undefinedms
+  - name: 美国 加州 - undefinedms
     type: vmess
-    server: 178.93.212.141
+    server: 64.204.147.33
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 乌克兰 V2CROSS.COM - undefinedms
+  - name: 英国 V2CROSS.COM - undefinedms
+    type: vmess
+    server: 82.153.233.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇪🇸ES_1|1.1MB/s - undefinedms
+    type: vmess
+    server: 151.247.78.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇵🇪PE_1|2.6MB/s - undefinedms
+    type: vmess
+    server: 82.47.13.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_12|2.1MB/s - undefinedms
+    type: vmess
+    server: 64.204.147.143
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇭CH_3|2.3MB/s - undefinedms
+    type: vmess
+    server: 82.153.233.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇭CH_4|1.7MB/s - undefinedms
+    type: vmess
+    server: 82.153.233.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_13|2.2MB/s - undefinedms
+    type: vmess
+    server: 82.153.62.144
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_14|1.2MB/s - undefinedms
+    type: vmess
+    server: 82.153.62.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇪🇸ES_3|1.4MB/s - undefinedms
+    type: vmess
+    server: 151.247.78.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_15|1.5MB/s - undefinedms
+    type: vmess
+    server: 151.242.31.197
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_3|2.5MB/s - undefinedms
+    type: vmess
+    server: 173.232.182.132
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇦🇺AU_1|2.0MB/s - undefinedms
+    type: vmess
+    server: 158.173.18.208
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_4|1.4MB/s - undefinedms
+    type: vmess
+    server: 176.126.194.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇦CA_1|1.2MB/s - undefinedms
+    type: vmess
+    server: 178.93.212.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇮🇹IT_2|1.4MB/s - undefinedms
+    type: vmess
+    server: 202.50.253.123
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇭CH_5|2.5MB/s - undefinedms
+    type: vmess
+    server: 82.153.233.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_16|1.7MB/s - undefinedms
+    type: vmess
+    server: 82.153.62.187
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_5|2.0MB/s - undefinedms
+    type: vmess
+    server: 176.126.194.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇧🇪BE_3|3.7MB/s - undefinedms
+    type: vmess
+    server: 188.191.111.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇭CH_6|3.2MB/s - undefinedms
+    type: vmess
+    server: 82.153.233.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_7|1.0MB/s - undefinedms
+    type: vmess
+    server: 173.232.182.132
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_17|3.2MB/s - undefinedms
+    type: vmess
+    server: 82.153.62.87
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇦CA_2|2.9MB/s - undefinedms
+    type: vmess
+    server: 178.93.212.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_18|1.5MB/s - undefinedms
+    type: vmess
+    server: 64.204.147.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_19|1.9MB/s - undefinedms
+    type: vmess
+    server: 82.153.62.178
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_21|1.7MB/s - undefinedms
+    type: vmess
+    server: 82.153.62.133
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_11|2.7MB/s - undefinedms
+    type: vmess
+    server: 76.9.109.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_12|2.5MB/s - undefinedms
+    type: vmess
+    server: 173.232.182.168
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇦CA_3|1.5MB/s - undefinedms
+    type: vmess
+    server: 178.93.212.143
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇦CA_4|2.0MB/s - undefinedms
     type: vmess
     server: 178.93.212.233
     port: 1270
@@ -85,107 +476,24 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 丹麦 V2CROSS.COM - undefinedms
+  - name: 🇩🇪DE_32|1.2MB/s - undefinedms
     type: vmess
-    server: 158.173.140.8
+    server: 82.153.62.135
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 乌克兰 V2CROSS.COM - undefinedms
+  - name: 🇺🇸US_16|1.8MB/s - undefinedms
     type: vmess
-    server: 178.93.212.51
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: raw
-  - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
-    type: vmess
-    server: 45.80.111.9
-    port: 2082
-    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: ip18.6929198.xyz
-  - name: 🇳🇱NL_1|1.7MB/s - undefinedms
-    type: vmess
-    server: 82.23.165.6
+    server: 173.232.182.6
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_1|1.3MB/s - undefinedms
-    type: vmess
-    server: 173.232.182.161
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: raw
-  - name: 🇺🇸_US_美国_IPV4 (2) - undefinedms
-    type: vmess
-    server: 172.66.0.1
-    port: 443
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: vmess.lbw666.dpdns.org
-  - name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
-    type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
-    type: vmess
-    server: 172.64.145.93
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: 🇨🇳_CN_中国_IPV4 (2) - undefinedms
-    type: vmess
-    server: 39.108.113.127
-    port: 10086
-    uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 39.108.113.127
   - name: 🇺🇸_US_美国_1 - undefinedms
     type: vmess
     server: 104.18.114.188
@@ -511,6 +819,58 @@ proxies:
       path: github.com/Alvin9999
       headers:
         Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_IPV4 (2) - undefinedms
+    type: vmess
+    server: 172.66.0.1
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
+    type: vmess
+    server: 172.67.190.164
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
+    type: vmess
+    server: 172.64.145.93
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: 🇨🇳_CN_中国_IPV4 (2) - undefinedms
+    type: vmess
+    server: 39.108.113.127
+    port: 10086
+    uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 39.108.113.127
   - name: 🇺🇸_US_美国_1 - undefinedms
     type: vmess
     server: 104.26.0.206
@@ -658,23 +1018,59 @@ proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
-      - GB VMESS-07 | free-nodes - undefinedms
+      - GB VMESS-01 | free-nodes - undefinedms
+      - DE VMESS-02 | free-nodes - undefinedms
+      - GB VMESS-03 | free-nodes - undefinedms
+      - DE VMESS-04 | free-nodes - undefinedms
+      - US VMESS-08 | free-nodes - undefinedms
+      - US VMESS-10 | free-nodes - undefinedms
+      - US VMESS-12 | free-nodes - undefinedms
+      - US VMESS-13 | free-nodes - undefinedms
+      - GB VMESS-14 | free-nodes - undefinedms
+      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
+      - 美国 加州 - undefinedms
+      - 美国  - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
+      - 乌克兰 V2CROSS.COM - undefinedms
+      - 西班牙 V2CROSS.COM - undefinedms
+      - 美国  - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
       - 美国 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
-      - 丹麦 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
-      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
-      - 🇳🇱NL_1|1.7MB/s - undefinedms
-      - 🇺🇸US_1|1.3MB/s - undefinedms
-      - 🇺🇸_US_美国_IPV4 (2) - undefinedms
-      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
-      - '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
-      - 🇨🇳_CN_中国_IPV4 (2) - undefinedms
+      - 美国 加州 - undefinedms
+      - 英国 V2CROSS.COM - undefinedms
+      - 🇪🇸ES_1|1.1MB/s - undefinedms
+      - 🇵🇪PE_1|2.6MB/s - undefinedms
+      - 🇩🇪DE_12|2.1MB/s - undefinedms
+      - 🇨🇭CH_3|2.3MB/s - undefinedms
+      - 🇨🇭CH_4|1.7MB/s - undefinedms
+      - 🇩🇪DE_13|2.2MB/s - undefinedms
+      - 🇩🇪DE_14|1.2MB/s - undefinedms
+      - 🇪🇸ES_3|1.4MB/s - undefinedms
+      - 🇩🇪DE_15|1.5MB/s - undefinedms
+      - 🇺🇸US_3|2.5MB/s - undefinedms
+      - 🇦🇺AU_1|2.0MB/s - undefinedms
+      - 🇺🇸US_4|1.4MB/s - undefinedms
+      - 🇨🇦CA_1|1.2MB/s - undefinedms
+      - 🇮🇹IT_2|1.4MB/s - undefinedms
+      - 🇨🇭CH_5|2.5MB/s - undefinedms
+      - 🇩🇪DE_16|1.7MB/s - undefinedms
+      - 🇺🇸US_5|2.0MB/s - undefinedms
+      - 🇧🇪BE_3|3.7MB/s - undefinedms
+      - 🇨🇭CH_6|3.2MB/s - undefinedms
+      - 🇺🇸US_7|1.0MB/s - undefinedms
+      - 🇩🇪DE_17|3.2MB/s - undefinedms
+      - 🇨🇦CA_2|2.9MB/s - undefinedms
+      - 🇩🇪DE_18|1.5MB/s - undefinedms
+      - 🇩🇪DE_19|1.9MB/s - undefinedms
+      - 🇩🇪DE_21|1.7MB/s - undefinedms
+      - 🇺🇸US_11|2.7MB/s - undefinedms
+      - 🇺🇸US_12|2.5MB/s - undefinedms
+      - 🇨🇦CA_3|1.5MB/s - undefinedms
+      - 🇨🇦CA_4|2.0MB/s - undefinedms
+      - 🇩🇪DE_32|1.2MB/s - undefinedms
+      - 🇺🇸US_16|1.8MB/s - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_2 - undefinedms
       - 🇺🇸_US_美国_3 - undefinedms
@@ -700,6 +1096,10 @@ proxy-groups:
       - 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大 - undefinedms
       - 🇺🇸_US_美国_21 - undefinedms
       - 🇺🇸_US_美国_22 - undefinedms
+      - 🇺🇸_US_美国_IPV4 (2) - undefinedms
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
+      - '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
+      - 🇨🇳_CN_中国_IPV4 (2) - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_4 - undefinedms
       - 🇬🇧_GB_英国 - undefinedms
@@ -717,23 +1117,59 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
-      - GB VMESS-07 | free-nodes - undefinedms
+      - GB VMESS-01 | free-nodes - undefinedms
+      - DE VMESS-02 | free-nodes - undefinedms
+      - GB VMESS-03 | free-nodes - undefinedms
+      - DE VMESS-04 | free-nodes - undefinedms
+      - US VMESS-08 | free-nodes - undefinedms
+      - US VMESS-10 | free-nodes - undefinedms
+      - US VMESS-12 | free-nodes - undefinedms
+      - US VMESS-13 | free-nodes - undefinedms
+      - GB VMESS-14 | free-nodes - undefinedms
+      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
+      - 美国 加州 - undefinedms
+      - 美国  - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
+      - 乌克兰 V2CROSS.COM - undefinedms
+      - 西班牙 V2CROSS.COM - undefinedms
+      - 美国  - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
       - 美国 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
-      - 丹麦 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
-      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
-      - 🇳🇱NL_1|1.7MB/s - undefinedms
-      - 🇺🇸US_1|1.3MB/s - undefinedms
-      - 🇺🇸_US_美国_IPV4 (2) - undefinedms
-      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
-      - '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
-      - 🇨🇳_CN_中国_IPV4 (2) - undefinedms
+      - 美国 加州 - undefinedms
+      - 英国 V2CROSS.COM - undefinedms
+      - 🇪🇸ES_1|1.1MB/s - undefinedms
+      - 🇵🇪PE_1|2.6MB/s - undefinedms
+      - 🇩🇪DE_12|2.1MB/s - undefinedms
+      - 🇨🇭CH_3|2.3MB/s - undefinedms
+      - 🇨🇭CH_4|1.7MB/s - undefinedms
+      - 🇩🇪DE_13|2.2MB/s - undefinedms
+      - 🇩🇪DE_14|1.2MB/s - undefinedms
+      - 🇪🇸ES_3|1.4MB/s - undefinedms
+      - 🇩🇪DE_15|1.5MB/s - undefinedms
+      - 🇺🇸US_3|2.5MB/s - undefinedms
+      - 🇦🇺AU_1|2.0MB/s - undefinedms
+      - 🇺🇸US_4|1.4MB/s - undefinedms
+      - 🇨🇦CA_1|1.2MB/s - undefinedms
+      - 🇮🇹IT_2|1.4MB/s - undefinedms
+      - 🇨🇭CH_5|2.5MB/s - undefinedms
+      - 🇩🇪DE_16|1.7MB/s - undefinedms
+      - 🇺🇸US_5|2.0MB/s - undefinedms
+      - 🇧🇪BE_3|3.7MB/s - undefinedms
+      - 🇨🇭CH_6|3.2MB/s - undefinedms
+      - 🇺🇸US_7|1.0MB/s - undefinedms
+      - 🇩🇪DE_17|3.2MB/s - undefinedms
+      - 🇨🇦CA_2|2.9MB/s - undefinedms
+      - 🇩🇪DE_18|1.5MB/s - undefinedms
+      - 🇩🇪DE_19|1.9MB/s - undefinedms
+      - 🇩🇪DE_21|1.7MB/s - undefinedms
+      - 🇺🇸US_11|2.7MB/s - undefinedms
+      - 🇺🇸US_12|2.5MB/s - undefinedms
+      - 🇨🇦CA_3|1.5MB/s - undefinedms
+      - 🇨🇦CA_4|2.0MB/s - undefinedms
+      - 🇩🇪DE_32|1.2MB/s - undefinedms
+      - 🇺🇸US_16|1.8MB/s - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_2 - undefinedms
       - 🇺🇸_US_美国_3 - undefinedms
@@ -759,6 +1195,10 @@ proxy-groups:
       - 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大 - undefinedms
       - 🇺🇸_US_美国_21 - undefinedms
       - 🇺🇸_US_美国_22 - undefinedms
+      - 🇺🇸_US_美国_IPV4 (2) - undefinedms
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - undefinedms
+      - '@DeltaKroneckerGithub_3021_IPV4 - undefinedms'
+      - 🇨🇳_CN_中国_IPV4 (2) - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_4 - undefinedms
       - 🇬🇧_GB_英国 - undefinedms
